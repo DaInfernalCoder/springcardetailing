@@ -1,0 +1,107 @@
+{
+  "config": {
+    "headers": [
+      {
+        "source": "/(.*)",
+        "headers": [
+          {
+            "key": "Strict-Transport-Security",
+            "value": "max-age=31536000; includeSubDomains"
+          },
+          {
+            "key": "X-Content-Type-Options",
+            "value": "nosniff"
+          },
+          {
+            "key": "X-Frame-Options",
+            "value": "SAMEORIGIN"
+          },
+          {
+            "key": "Referrer-Policy",
+            "value": "strict-origin-when-cross-origin"
+          },
+          {
+            "key": "Permissions-Policy",
+            "value": "camera=(), microphone=(), geolocation=()"
+          },
+          {
+            "key": "Content-Security-Policy",
+            "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https:; connect-src 'self' https://cloudflareinsights.com; frame-ancestors 'self'; base-uri 'self'; form-action 'self'"
+          }
+        ]
+      }
+    ]
+  },
+  "domains": [
+    {
+      "name": "www.springcardetailing.us",
+      "apexName": "springcardetailing.us",
+      "redirect": "springcardetailing.us",
+      "redirectStatusCode": 308,
+      "verified": true
+    },
+    {
+      "name": "springcardetailing.us",
+      "apexName": "springcardetailing.us",
+      "redirect": null,
+      "redirectStatusCode": null,
+      "verified": true
+    }
+  ],
+  "files": [
+    "/404.html",
+    "/about/index.html",
+    "/assets/favicon.svg",
+    "/assets/logo.svg",
+    "/assets/spring-buff-red.jpg",
+    "/assets/spring-foam-sedan.jpg",
+    "/assets/spring-headlight-mask.jpg",
+    "/assets/spring-hood-polish.jpg",
+    "/assets/spring-polish-pro.jpg",
+    "/assets/spring-scrub-windshield.jpg",
+    "/assets/spring-sponge-headlamp.jpg",
+    "/assets/spring-upholstery-vacuum.jpg",
+    "/b27d5f0c8e1a4936a0d4c7e19f3b8a52.txt",
+    "/blog/how-often-to-detail-a-car-in-spring-tx/index.html",
+    "/blog/index.html",
+    "/blog/mobile-detailing-vs-automatic-car-wash/index.html",
+    "/blog/signs-your-car-interior-needs-a-detail/index.html",
+    "/contact/index.html",
+    "/faq/index.html",
+    "/gallery/index.html",
+    "/index.html",
+    "/llms.txt",
+    "/locations/augusta-pines-spring-tx/exterior-car-detailing-augusta-pines/index.html",
+    "/locations/augusta-pines-spring-tx/headlight-restoration-augusta-pines/index.html",
+    "/locations/augusta-pines-spring-tx/index.html",
+    "/locations/augusta-pines-spring-tx/interior-car-detailing-augusta-pines/index.html",
+    "/locations/augusta-pines-spring-tx/mobile-car-wash-augusta-pines/index.html",
+    "/locations/gleannloch-farms-spring-tx/exterior-car-detailing-gleannloch-farms/index.html",
+    "/locations/gleannloch-farms-spring-tx/headlight-restoration-gleannloch-farms/index.html",
+    "/locations/gleannloch-farms-spring-tx/index.html",
+    "/locations/gleannloch-farms-spring-tx/interior-car-detailing-gleannloch-farms/index.html",
+    "/locations/gleannloch-farms-spring-tx/mobile-car-wash-gleannloch-farms/index.html",
+    "/locations/index.html",
+    "/locations/old-town-spring-tx/exterior-car-detailing-old-town/index.html",
+    "/locations/old-town-spring-tx/headlight-restoration-old-town/index.html",
+    "/locations/old-town-spring-tx/index.html",
+    "/locations/old-town-spring-tx/interior-car-detailing-old-town/index.html",
+    "/locations/old-town-spring-tx/mobile-car-wash-old-town/index.html",
+    "/locations/spring-tx/exterior-car-detailing-spring/index.html",
+    "/locations/spring-tx/headlight-restoration-spring/index.html",
+    "/locations/spring-tx/index.html",
+    "/locations/spring-tx/interior-car-detailing-spring/index.html",
+    "/locations/spring-tx/mobile-car-wash-spring/index.html",
+    "/reviews/index.html",
+    "/robots.txt",
+    "/script.js",
+    "/services/exterior-car-detailing/index.html",
+    "/services/headlight-restoration/index.html",
+    "/services/index.html",
+    "/services/interior-car-detailing/index.html",
+    "/services/mobile-car-wash/index.html",
+    "/site.webmanifest",
+    "/sitemap.xml",
+    "/styles.css"
+  ]
+}
