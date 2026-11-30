@@ -10,12 +10,17 @@ Outcome: full make-gmb launch. Sumit approved domain + number 2026-11-30.
 - Registries: GMB-PHONE-ASSIGNMENTS.csv (#60) and GMB-ADDRESS-ASSIGNMENTS.csv (#62) done.
 - /map planned pin added (Redis gmbreview:gmb-map:planned:v1, id 5a594cff-...). Remove/convert when live.
 
-## Tasks
-- [x] domain, number, registries, planned pin
-- [ ] GHL friendly name "Spring Mobile Car Detailing Co", call connect off, whisper "Spring Mobile Car Detailing Co"
-- [x] Cloudflare zone (Free, NS hasslo/vivienne.ns.cloudflare.com) + Spaceship nameservers saved 2026-11-30; activation pending propagation
-- [ ] original site (own palette/type/layout/logo/copy/photos; ref ~/gmb-build/rebuild/engine.py) + repo springcardetailing + deploy + SEO gate
-- [ ] scheduler (src/businesses.json, routes, deploy, sync copy), mailbox batch + DNS, quote roster, Review Kit
-- [ ] sheet rows, GMB pack, enqueue-gmb to /make, Search Console prompt
+## State (2026-11-30)
+- Site live: https://springcardetailing.us (Worker springcardetailing, repo DaInfernalCoder/springcardetailing, push deploys). seo_check 0 BLOCK, CWV OK. Generator: ~/gmb-build/rebuild/site_spring.py + sp_content.py + sp_more.py.
+- Cloudflare zone active, apex+www attached, Always Use HTTPS on, Purelymail DNS imported.
+- Scheduler: business + routes deployed, sync file copied to Hetzner. /scheduling live.
+- GHL number configured (friendly name, call connect off, whisper on). Call routing target (team member) NOT set.
+- Quote roster entry + logo pushed to Review Kit. Sheet: Backlinks row A-C added (password pending).
+- /make queued (no account capacity: unassigned). GMB pack complete (logo, 4 covers, 4 business photos, GMB-INFO, SOURCES).
+- Planned /map pin still present; remove when the live GMB is added by /make.
 
-Next action: GHL number config, then build original site (site_spring.py in ~/gmb-build/rebuild, own design; Cypress is the latest reference for engine usage only).
+## Remaining
+- Sumit: run `bash "_GMB Operations/mailbox-setup/finish-mailboxes.sh" "_GMB Operations/mailbox-setup/mailboxes-batch-2026-11-30-spring.txt"`
+- Sumit: Search Console Domain property + TXT token
+- Create GMB on Google (name, address, pack), then paste Maps link in /make
+- Other tracking systems (profile-links, addresses, names, rank-grid, /map) get added by the /make worker after the Maps link
